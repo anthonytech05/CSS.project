@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul li{
+    display: inline;
+    margin: 10px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: green;
+    text-transform: capitalize;
+}
+
+ul li a:hover{
+    color: red;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+    padding: 10 px;
+    text-transform: uppercase;
+}
+
+.body{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 40px;
+}
+
+.body img{
+    width:400px;
+    height:400px;
+    margin: 40px;
+}
+
+.space:hover{
+    background-color: blue;
+}
+
+.space{
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    margin-top: 30px;
+    padding: 8px;
+}
+
+.snow{
+    background-color: whitesmoke;
+    color: blue;
+    border-radius: 10px;
+    padding: 8px;
+  
+}

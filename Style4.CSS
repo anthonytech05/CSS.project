@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul li{
+    display: inline;
+    margin: 10px;
+
+}
+
+ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+ul li a:hover{
+    color: blue;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: tomato;
+    padding: 10px;
+    color: white;
+}
+
+.bro img{
+    width: 400px;
+    height: 400px;
+}
+
+.bro{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.btn{
+    border-radius: 15px;
+    padding: 6px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+.btn:hover{
+    background-color: aqua;
+}
+
+.hero-text p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
